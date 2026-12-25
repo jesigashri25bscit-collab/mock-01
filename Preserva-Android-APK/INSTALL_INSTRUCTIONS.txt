@@ -1,0 +1,20 @@
+PRESERVA — ANDROID INSTALLATION INSTRUCTIONS
+=============================================
+
+File: preserva-1.0.0.apk
+App Name: Preserva (The Art of Preserving Heritage)
+Version: 1.0.0+1
+Package ID: com.preserva.heritage.preserva
+
+HOW TO TRANSFER & INSTALL VIA USB:
+1. Connect your Android phone to your computer with a USB cable.
+2. On your phone, swipe down the notification shade and choose "File transfer" / "MTP".
+3. On your computer, open File Explorer -> This PC -> Your Phone -> Internal Storage -> Download.
+4. Copy the folder "Preserva-Android-APK" (or just "preserva-1.0.0.apk") into the phone's Download folder.
+5. Safely disconnect your phone from the computer.
+6. On your phone, open the "Files" / "My Files" app -> Downloads -> Preserva-Android-APK.
+7. Tap "preserva-1.0.0.apk".
+8. If prompted, tap "Settings" and allow "Install unknown apps" for your Files app.
+9. Tap "Install", wait for installation to finish, and tap "Open".
+
+Enjoy Preserva!

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Deep Forest Green solid background -->
+    <path
+        android:fillColor="#173D32"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Subtle Antique Gold seal ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#D6AE64"
+        android:strokeWidth="1.2"
+        android:strokeAlpha="0.45"
+        android:pathData="M54,12 A42,42 0 1,1 53.99,12 Z" />
+</vector>

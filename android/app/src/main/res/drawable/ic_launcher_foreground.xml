@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Jar Lid (Antique Gold) -->
+    <path
+        android:fillColor="#D6AE64"
+        android:pathData="M43,31 h22 a2,2 0 0,1 2,2 v3 a2,2 0 0,1 -2,2 h-22 a2,2 0 0,1 -2,-2 v-3 a2,2 0 0,1 2,-2 z" />
+    <!-- Glass Preserving Jar Body (Warm Ivory outline) -->
+    <path
+        android:fillColor="#14F8F5EC"
+        android:strokeColor="#F8F5EC"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M44,39 L64,39 Q71,44 71,52 L71,71 Q71,77 65,77 L43,77 Q37,77 37,71 L37,52 Q37,44 44,39 Z" />
+    <!-- Botanical Leaf Inside Jar (Antique Gold) -->
+    <path
+        android:fillColor="#D6AE64"
+        android:pathData="M54,68 Q43,58 54,46 Q65,58 54,68 Z" />
+    <!-- Leaf Central Vein -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#173D32"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:pathData="M54,70 L54,49 M54,59 L50,56 M54,62 L58,59" />
+</vector>
